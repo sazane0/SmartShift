@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "QuxYSdv5FsSso1tv1Q7RWZaKddQZsmHhWKiE7uMVwJc=",
+  "Source": "SmartShift.Backend",
+  "BasePath": "_content/SmartShift.Backend",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

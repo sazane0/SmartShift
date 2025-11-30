@@ -1,0 +1,12 @@
+{
+    "app": "dotnet run --project infra/SmartShift.Infra.csproj",
+    "context": {
+        "@aws-cdk/core:bootstrapQualifier": "hnb659fds",
+        "@aws-cdk/aws-lambda:recognizeLayerVersion": true,
+        "@aws-cdk/core:checkSecretUsage": true,
+        "@aws-cdk/core:target-partitions": [
+            "aws",
+            "aws-cn"
+        ]
+    }
+}
